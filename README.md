@@ -1,3 +1,3 @@
 # daily-study-dashboard
 
-Initial repository setup.
+Complete project details.
