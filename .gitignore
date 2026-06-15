@@ -1,3 +1,19 @@
-node_modules/
+# OS files
 .DS_Store
-*.bak
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if ever added)
+node_modules/
+package-lock.json
+
+# Misc
+*.log
+*.tmp
